@@ -1,0 +1,25 @@
+{
+  "model_type": "LSTM",
+  "dataset_signature": {
+    "file_name": "Apple(AAPL) Historical Data.csv",
+    "file_size": 166555,
+    "modified_time_ns": 1773084558000000000,
+    "sha256": "b32ec015c8b400c0755dc3d81e2421b4bd62a161407bbb5937b3cd4c843e516f"
+  },
+  "feature_columns": [
+    "Return_lag1",
+    "Return_lag2",
+    "Return_lag3",
+    "Vol_lag1",
+    "Vol_lag2",
+    "Rolling_Mean_5",
+    "Rolling_Std_5"
+  ],
+  "window_size": 30,
+  "input_shape": [
+    30,
+    7
+  ],
+  "trained_at": "2026-04-28T22:48:10.976750+00:00",
+  "saved_at": "2026-04-28T22:48:11.020181+00:00"
+}

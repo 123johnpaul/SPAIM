@@ -1,0 +1,22 @@
+{
+  "model_type": "Linear Regression",
+  "dataset_signature": {
+    "file_name": "Amazon(AMZN) Historical Data.csv",
+    "file_size": 166054,
+    "modified_time_ns": 1773084990000000000,
+    "sha256": "bef3f9673a4d31fa2a2a5ac9e02ef8f4ee9f6900d14415e5155fd85890a47b57"
+  },
+  "feature_columns": [
+    "Return_lag1",
+    "Return_lag2",
+    "Return_lag3",
+    "Vol_lag1",
+    "Vol_lag2",
+    "Rolling_Mean_5",
+    "Rolling_Std_5"
+  ],
+  "window_size": 30,
+  "input_shape": null,
+  "trained_at": "2026-04-29T11:31:14.946229+00:00",
+  "saved_at": "2026-04-29T11:31:14.946996+00:00"
+}

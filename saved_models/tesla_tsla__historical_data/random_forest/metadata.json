@@ -1,0 +1,22 @@
+{
+  "model_type": "Random Forest",
+  "dataset_signature": {
+    "file_name": "Tesla(TSLA) Historical Data.csv",
+    "file_size": 166815,
+    "modified_time_ns": 1773084789000000000,
+    "sha256": "9cd9e296ad813c6fbdfc142648c7631c327ddadaec7691baf854954f27a4317c"
+  },
+  "feature_columns": [
+    "Return_lag1",
+    "Return_lag2",
+    "Return_lag3",
+    "Vol_lag1",
+    "Vol_lag2",
+    "Rolling_Mean_5",
+    "Rolling_Std_5"
+  ],
+  "window_size": 30,
+  "input_shape": null,
+  "trained_at": "2026-04-28T23:12:28.211231+00:00",
+  "saved_at": "2026-04-28T23:12:28.274540+00:00"
+}
